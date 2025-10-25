@@ -1,2 +1,0 @@
-# License
-ProjectMichi Project License
